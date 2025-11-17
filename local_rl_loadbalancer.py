@@ -30,9 +30,9 @@ except Exception as e:
 
 # Cloud server URLs
 SERVERS = [
-    "https://loadbalancer-server-1.onrender.com",
-    "https://loadbalancer-server-2.onrender.com",
-    "https://loadbalancer-server-3.onrender.com"
+    "https://load-server-1.onrender.com",
+    "https://load-server-2.onrender.com",
+    "https://load-server-3.onrender.com"
 ]
 
 print("="*60)
