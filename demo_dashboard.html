@@ -275,7 +275,7 @@
     </div>
 
     <script>
-      const CLOUD_URL = "https://loadbalancer-main-server.onrender.com";
+      const CLOUD_URL = "https://load-main-server.onrender.com";
       const LOCAL_URL = "http://localhost:8005";
 
       let chart;
@@ -374,7 +374,7 @@
         let avgTime;
 
         if (algo === "rl") {
-          // RL uses simulated time (0.1-0.3s range)
+          
           avgTime = (data.simulated_avg_response_time || 0).toFixed(3);
         } else {
           // RR & LC use actual cloud response time calculated from frontend timing
